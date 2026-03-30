@@ -1,0 +1,73 @@
+Product Roadmap — Q1 2025
+Owner: Ananya Mehta (Head of Product) | Status: Approved | Last revised: Jan 5, 2025
+
+THEME 1: SEARCH & DISCOVERY (Highest Priority)
+
+[P0] Semantic search overhaul
+  - Replace BM25-only engine with hybrid semantic + keyword approach
+  - Use bi-encoder models for retrieval, cross-encoder for re-ranking
+  - Target: 30% improvement in search success rate (measured by click-through)
+  - ETA: End of February | Owner: Search Squad
+
+[P0] Filters and facets on search results
+  - Filter by document type, date range, author, tags
+  - ETA: Mid-February | Owner: Search Squad
+
+[P1] Synonym and abbreviation handling
+  - Build a custom synonym dictionary (e.g. "RFP" = "request for proposal")
+  - Admin UI to manage synonyms
+  - ETA: End of March | Owner: Search Squad + Design
+
+THEME 2: DOCUMENT MANAGEMENT
+
+[P0] Google Drive integration (OAuth)
+  - Users connect their Google Workspace account
+  - Auto-index documents; re-index on edit via Drive webhook
+  - ETA: End of January | Owner: Integrations Squad
+
+[P1] Notion integration
+  - Read-only indexing of Notion workspace pages
+  - ETA: End of March | Owner: Integrations Squad
+  - NOTE: Deprioritise if Drive integration slips
+
+[P1] Document versioning
+  - Show version history for uploaded documents
+  - ETA: End of March | Owner: Platform Squad
+
+THEME 3: AI ANSWER QUALITY
+
+[P0] Source citation in AI answers
+  - Every AI-generated answer must cite the document it came from
+  - Users can click a citation to view the source
+  - ETA: January 20 | Owner: AI Squad
+
+[P1] Answer feedback loop
+  - Thumbs up / thumbs down on each answer
+  - Negative feedback triggers a review queue for the content team
+  - ETA: End of February | Owner: AI Squad + Data
+
+[P1] Hallucination guardrail
+  - If the LLM cannot find a grounded answer, it must say so — not guess
+  - Implement confidence threshold with a fallback message
+  - ETA: End of February | Owner: AI Squad
+
+THEME 4: ACCESS & SECURITY
+
+[P0] Role-based access control
+  - Admin, Editor, Viewer roles
+  - Documents can be marked team-private or org-wide
+  - ETA: End of January | Owner: Platform Squad
+
+[P1] SSO integration (Google Workspace, Okta)
+  - ETA: End of February | Owner: Platform Squad
+
+SUCCESS METRICS
+- Search success rate: target 75% by end of Q1
+- Time-to-first-answer: p50 < 3s, p95 < 8s
+- Monthly active users: 200 by end of Q1
+- Answer satisfaction (thumbs up rate): > 70%
+
+RISKS
+- Drive integration blocked on legal review of OAuth data policy (ETA: Jan 10)
+- Semantic search overhaul needs GPU instance from ML infra — confirmed for Jan 8
+- If bi-encoder latency > 500ms p50, fall back to lighter MiniLM model

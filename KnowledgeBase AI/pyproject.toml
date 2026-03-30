@@ -1,0 +1,15 @@
+[project]
+name = "sattva-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "google-genai>=1.69.0",
+    "google-generativeai>=0.8.6",
+    "numpy>=2.4.3",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.3.0",
+    "streamlit>=1.55.0",
+]

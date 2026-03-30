@@ -1,0 +1,26 @@
+Remote Work Policy
+Document Owner: HR Department | Last Updated: January 2025
+
+1. Overview
+Sattva Technologies supports flexible, remote-first work arrangements for all full-time employees. This policy outlines eligibility, expectations, and guidelines for remote work.
+
+2. Eligibility
+All full-time employees who have completed their 90-day onboarding period are eligible for remote work. Employees must maintain a performance rating of "Meets Expectations" or above in their most recent review.
+
+3. Work Hours & Availability
+Remote employees are expected to be available during core hours: 10:00 AM to 4:00 PM in their local time zone. Outside of core hours, employees may flex their schedules to suit personal productivity patterns. All remote employees must attend weekly team standups via video call.
+
+4. Equipment & Security
+The company provides a laptop and peripherals for remote work. Employees must use the company-issued VPN when accessing internal systems. Personal devices may only be used for non-sensitive tasks. Two-factor authentication (2FA) is mandatory for all company accounts.
+
+5. Home Office Stipend
+Employees receive a one-time stipend of Rs. 15,000 for home office setup and a monthly internet reimbursement of Rs. 1,500 upon submitting receipts.
+
+6. In-Office Requirements
+All employees are expected to come to the office at least one day per week for team collaboration. Quarterly all-hands meetings are mandatory in-person events. New hires must work from the office for the first 30 days.
+
+7. Communication Expectations
+Remote employees should respond to messages on Slack within 2 hours during core hours. Status should be kept up to date. Out-of-office periods must be flagged in Google Calendar and on Slack with at least 48 hours advance notice.
+
+8. Performance & Accountability
+Remote work is a privilege based on trust and performance. Managers will review remote arrangements quarterly. Underperformance or policy violations may result in mandatory office attendance or revocation of remote work privileges.

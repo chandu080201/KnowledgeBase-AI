@@ -1,0 +1,68 @@
+Engineering Onboarding Guide
+Last Updated: February 2025 | Maintained by: Platform Engineering
+
+Welcome! This guide helps you get set up in your first week. Don't try to absorb everything on day one.
+
+WEEK 1 CHECKLIST
+[ ] Laptop setup — ask IT for the standard image
+[ ] Get added to GitHub org — ask your manager
+[ ] Join Slack channels: #engineering, #deployments, #alerts, your squad channel
+[ ] Set up local dev environment (steps below)
+[ ] Complete mandatory security training (link in your welcome email)
+[ ] Schedule 1:1 with your manager
+[ ] Meet your onboarding buddy (assigned by HR)
+
+LOCAL DEVELOPMENT SETUP
+Prerequisites: Git, Docker Desktop, Node 20 LTS, Python 3.11+
+
+1. Clone the monorepo:
+   git clone git@github.com:sattva-tech/platform.git
+
+2. Copy the environment template:
+   cp .env.example .env
+   (Fill in values from 1Password — ask your buddy for access)
+
+3. Start services:
+   docker compose up -d
+   This starts Postgres, Redis, and the email mock server.
+
+4. Run the backend:
+   cd services/api && pip install -r requirements.txt
+   uvicorn main:app --reload
+
+5. Run the frontend:
+   cd web && npm install && npm run dev
+
+App runs at http://localhost:3000. If you hit port conflicts, check 5432 (Postgres) and 6379 (Redis).
+
+KEY TOOLS & SYSTEMS
+- Code: GitHub (monorepo: sattva-tech/platform)
+- Branch naming: feat/<ticket-id>-description or fix/<ticket-id>-description
+- All PRs need 1 approval + passing CI before merge
+- We use conventional commits: feat:, fix:, chore:, docs:
+- Project management: Jira — sprints are 2 weeks
+- Standups: async on Slack by 10 AM via /standup bot
+- CI/CD: GitHub Actions → auto-deploy to staging on merge to main
+- Production deploys: manual, Tuesdays and Thursdays only (no Friday deploys)
+- Monitoring: Datadog (APM), Sentry (errors), PagerDuty (on-call)
+- Cloud: AWS ap-south-1 (Mumbai), Kubernetes on EKS
+- Secrets: AWS Secrets Manager + 1Password
+
+COMMUNICATION NORMS
+- Slack is primary. Email for external comms only.
+- Default to public channels over DMs.
+- Reply within 2 hours during core hours (10 AM – 4 PM IST).
+- Code reviews: aim to respond within 1 business day. Use nit: for non-blocking comments.
+
+FIRST MONTH GOALS
+Week 1: Setup, team intros, read architecture docs
+Week 2: Pick up a starter ticket (labelled good-first-issue in Jira), pair with buddy
+Week 3: Ship your first PR to production
+Week 4: Present a 5-minute lightning talk in the team sync
+
+WHO TO ASK FOR WHAT
+- Access & accounts: #it-support on Slack
+- Architecture questions: #platform-eng
+- HR / leave / payroll: hr@sattvatech.in
+- Production incidents: #incident channel, then page on-call via PagerDuty
+- Expense reimbursements: Zoho Expense (link in Confluence)

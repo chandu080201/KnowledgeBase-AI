@@ -1,0 +1,31 @@
+Q4 2024 Project Retrospective — Atlas Platform
+Date: December 20, 2024 | Facilitator: Priya Sharma | Team: Atlas Engineering
+
+WHAT WENT WELL
+- Shipped the new search indexing pipeline 2 weeks ahead of schedule.
+- Automated test coverage went from 48% to 79% this quarter.
+- Cross-team collaboration with Data Science on the ranking algorithm was smooth.
+- Weekly demos kept stakeholders aligned and reduced last-minute scope changes.
+- Adopting trunk-based development eliminated long-running branch conflicts from Q3.
+
+WHAT DIDN'T GO WELL
+- The iOS app release was delayed from October to December due to App Store review rejections related to privacy labels. We underestimated the review time.
+- Two critical production bugs slipped through in the payment flow — caught by users, not our monitoring. We need better alerting.
+- Deployment of the ML ranking model required three rollbacks. Lack of a canary deployment strategy was the root cause.
+- Team capacity was overstretched in November; three engineers were pulled into incident response for another team, blocking our sprint goals.
+
+ACTION ITEMS FOR Q1 2025
+1. Set up canary deployments using Argo Rollouts for all ML model releases. Owner: Rahul K. Due: Jan 31.
+2. Integrate PagerDuty with Datadog alerts for the payment service. Owner: Meena R. Due: Jan 15.
+3. Create an App Store release checklist to account for review lead times. Owner: Karthik S. Due: Jan 10.
+4. Establish a capacity buffer policy: max 15% of sprint capacity can be loaned out without VP approval. Owner: Priya S. Due: Feb 1.
+
+KEY DECISIONS MADE THIS QUARTER
+- Adopted Kotlin for all new Android development; legacy Java modules to be migrated over Q1-Q2 2025.
+- Sunset the old REST-based search API in favour of GraphQL.
+- Decided NOT to migrate the database to Aurora Serverless due to latency concerns from benchmarks.
+- Sprint planning changed from 3-hour sessions to async doc review + 45-minute sync, effective Q1 2025.
+
+TEAM MORALE
+Average satisfaction score: 7.8/10 (up from 7.1 in Q3).
+Top anonymous concerns: unclear promotion criteria, limited learning budget utilization.
